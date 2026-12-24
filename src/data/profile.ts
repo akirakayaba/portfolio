@@ -12,7 +12,7 @@ export const profile = {
 }
 
 export const intro =
-  'I studied Computer Programming and Analysis at Fanshawe College and I build back ends, games and the odd 3D scene. I am looking for a software or backend developer role.'
+  'I studied Computer Programming and Analysis at Fanshawe College and I build back ends, games and C++ graphics. I am looking for a software or backend developer role.'
 
 export const about = [
   'My work runs from web APIs in ASP.NET Core and Express to a roguelike in Godot and OpenGL scenes in C++. I like the part of a program where the rules live: game logic, matching procedures, parsers, cipher rotors.',
